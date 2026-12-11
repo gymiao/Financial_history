@@ -1,0 +1,706 @@
+[
+  {
+    "id": "r0",
+    "group": "开始阅读",
+    "title": "金融史私人阅读馆",
+    "text": "这里围绕一个问题组织阅读：人们怎样把资金交给别人使用，凭什么相信能够收回，收益和风险由谁承担？\n建议顺序：先读知识地图，再看制度案例，最后进入书籍目录。每次读一个条目即可。\n材料说明：本馆的知识笔记是原创教学内容；书籍目录与章节导读分开标注。尚未获得八本书的完整正文，因此不能声称已完成八本书的逐章内容总结。目录导读只提供阅读问题，不能替代原书。\n阅读进度和笔记保存在本机浏览器。请定期导出备份；换浏览器或清理数据后需要导入。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r1",
+    "group": "知识地图",
+    "title": "货币与信用",
+    "text": "货币兼具计价、支付和价值储藏功能；信用则是跨时间履约的安排。两者有关，但不是同一概念。银行存款既是客户的资产，也是银行的负债。\n例子：商人赊购原料，今天得到货物，未来付款；这个承诺只有在卖方愿意接受、契约可执行时才有价值。\n研究时分别检查：用什么计价、用什么结算、谁发行、能否兑换、违约怎样处理。不要把所有地区都放入同一条“金属货币到纸币”的演进路线。",
+    "source": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-in-the-modern-economy-an-introduction",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r2",
+    "group": "知识地图",
+    "title": "利息与债券",
+    "text": "利息是跨时间使用资金的价格之一，受到期限、信用风险、流动性和通胀预期影响。名义利率扣除通胀后的实际购买力变化，才更接近储蓄者关心的结果。\n固定现金流债券在市场折现率上升时，现值通常下降。期限越长、现金流越靠后，对利率变化通常越敏感。\n研究历史债券要区分票面利率、市场收益率与持有期总回报。违约、税收、再投资和币种都可能改变结果。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r3",
+    "group": "知识地图",
+    "title": "银行与资产负债表",
+    "text": "银行用存款和其他融资支持贷款、证券等资产。资本是吸收损失的缓冲。账面资产大于负债，并不意味着现金足以应对集中提款。\n流动性问题是当前支付困难；偿付能力问题是资产价值不足以覆盖负债。两者会相互转化：被迫低价卖出资产，可能使暂时缺现金的银行遭受真实亏损。\n阅读银行危机时，画出存款人、银行、借款人和央行之间的资产负债关系。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r4",
+    "group": "知识地图",
+    "title": "股票、股份公司与保险",
+    "text": "债权通常约定偿付顺序和条件；股权承担剩余风险，也分享剩余收益。股份公司使多个出资者能够共同承担项目风险，但同时产生经营者与投资者的信息和激励问题。\n保险通过合同分担特定风险；风险是否可以分散，取决于事件之间的相关性。大量风险同时发生时，简单汇集并不能消除损失。\n研究金融发展时，也要看它如何支持贸易、基础设施与家庭保障。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r5",
+    "group": "知识地图",
+    "title": "财政、国债与国家信用",
+    "text": "政府借债把未来收入与当前支出联系起来。税收能力、预算安排、政治承诺和债权人权利，会影响政府融资条件。\n本币债与外币债不同；短期债与长期债不同；债务由国内持有还是境外持有，也影响危机传播和调整成本。\n债务占GDP比重只是起点，还需看利息支出、到期分布、经济增长、税基与融资条件。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r6",
+    "group": "知识地图",
+    "title": "汇率与国际货币体系",
+    "text": "固定汇率意味着维持某种兑换承诺；浮动汇率允许价格调整，但不能自动消除外币债务风险。金本位、布雷顿森林体系与现代浮动汇率要放回各自的制度环境。\n如果企业收入来自本币、债务却以外币计价，本币贬值可能提高偿债负担。资本突然流出又可能迫使资产出售和信用收缩。\n比较历史时，应说明资本管制、储备、国际贷款渠道与政策权限。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r7",
+    "group": "知识地图",
+    "title": "泡沫、杠杆与金融传染",
+    "text": "资产上涨可能提高抵押品价值，使更多借款成为可能；新增购买又可能推高价格。反向过程则可能形成追加保证金、被迫出售和进一步下跌。\n但上涨本身不足以证明泡沫。需要研究现金流预期、融资结构、交易约束与参与者信息。\n危机传播可以经过共同债权人、银行间融资、贸易联系或预期变化。不能把不同危机都归结为同一个原因。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r8",
+    "group": "知识地图",
+    "title": "通胀、通缩与财富分配",
+    "text": "通胀改变货币购买力，也可能改变固定名义债务的实际负担。通缩则可能使既定债务相对于收入更沉重。\n影响并不平均：工资调整速度、资产种类、债务期限和合同指数化程度都会影响谁受益、谁受损。\n研究资产表现时，应同时记录名义与实际收益、币种、分红利息及观察窗口。历史相似不能直接转化为投资指令。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r9",
+    "group": "历史时间线",
+    "title": "早期金融",
+    "text": "债务记录、计量、利息与履约。关注契约如何使跨时间交换成为可能。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r10",
+    "group": "历史时间线",
+    "title": "中国货币传统",
+    "text": "把铸币、纸币、白银、税收和商业信用放在相应时代观察。不同货币与支付形式可以并存。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r11",
+    "group": "历史时间线",
+    "title": "商业与国家融资",
+    "text": "股份公司、国债和银行构成新的资金组织方式。关注法律、财政和投资者权利。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r12",
+    "group": "历史时间线",
+    "title": "工业化与国际资本",
+    "text": "铁路等长期项目需要大量资金；研究证券发行、投资者信息以及国际融资。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r13",
+    "group": "历史时间线",
+    "title": "战争与大萧条",
+    "text": "区分战争财政、物价变化、股市崩盘、银行恐慌和政策选择，不把它们压缩成一个事件。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r14",
+    "group": "历史时间线",
+    "title": "战后货币秩序",
+    "text": "1944年布雷顿森林会议提出战后制度安排；1971年美国停止美元对黄金的官方兑换，随后汇率安排继续演变。",
+    "source": "https://www.federalreservehistory.org/essays/bretton-woods-created",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r15",
+    "group": "历史时间线",
+    "title": "金融全球化",
+    "text": "研究跨境银行、外币债务、证券化与金融监管；联系日本泡沫、亚洲危机和2008年危机。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r16",
+    "group": "案例研究",
+    "title": "1694：英格兰银行与战争融资",
+    "text": "英格兰银行最初以私人银行形式为政府服务，成立的重要目的与对法国战争融资有关。\n机制：出资者提供资金，银行与政府建立债权债务和特许安排。研究重点是承诺怎样变得可信，而非把它等同于今天的中央银行。\n比较问题：私人信用与国家信用如何结合？财政能力和法律安排分别发挥什么作用？",
+    "source": "https://www.bankofengland.co.uk/about/history",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r17",
+    "group": "案例研究",
+    "title": "1930—1931：美国银行恐慌",
+    "text": "把1929年股灾与之后的银行恐慌分开考察。银行之间的往来关系可以传播局部机构的困难，储户提款又可能进一步压缩流动性。\n研究框架：银行资产质量、存款转现金、跨地区传染、央行回应。比较货币收缩解释与信贷中介受损解释，寻找地区差异及时间顺序。\n不能仅凭事后股价低点判断当时政策是否明显错误。",
+    "source": "https://www.federalreservehistory.org/essays/banking-panics-1930-31",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r18",
+    "group": "案例研究",
+    "title": "1970年代：通胀与政策约束",
+    "text": "这是研究供给冲击、工资价格形成、货币制度和政策回应的专题入口，不能简单归类为一次银行危机。\n先分开能源价格、一般物价、名义利率与实际利率，再研究它们怎样相互作用。比较国家之间的政策选择，避免由单一国家经历推导普遍规律。\n数据练习：用同一币种比较现金、长期债券和股票的含收益回报，明确起止年份。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r19",
+    "group": "案例研究",
+    "title": "2008：房地产、证券化与短期融资",
+    "text": "把借款人、放贷机构、证券化载体、投资者和短期资金提供者画在同一张关系图上。关注资产现金流与融资期限是否匹配。\n机制问题：抵押品价值下降后，损失通过哪些合同传递？融资不续作会怎样迫使资产出售？担保与流动性支持分别处理什么问题？\n比较1930年代时，要说明存款保险、央行工具、监管范围和跨境融资的制度差异。",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r20",
+    "group": "研究方法",
+    "title": "从故事到证据",
+    "text": "一份研究笔记包含：明确问题、事实时间线、参与者关系、机制解释、竞争解释和结论边界。\n原始材料包括契约、账簿、年报、法规和当时报刊。央行网站的历史文章通常是二手叙述，也需要辨认作者与依据。\n数据必须记录来源、单位、时间频率、缺失值、修订情况。跨时代比较要处理币种、通胀、边界变化与统计口径。\n不要只选择支持自己判断的案例；也要问：相似条件下，为什么有些地方没有发生危机？",
+    "source": "",
+    "status": "原创学习笔记"
+  },
+  {
+    "id": "r21",
+    "group": "书籍 · 货币崛起",
+    "title": "读前说明",
+    "text": "六章英文初版结构；中文标题为阅读提示\n资料状态：已核对目录或公开介绍，未完成逐章正文核验。以下为简短主题导读／目录索引，不冒充原书逐章摘要。",
+    "source": "https://en.wikipedia.org/wiki/The_Ascent_of_Money",
+    "status": "目录已核对 · 正文待核验"
+  },
+  {
+    "id": "r22",
+    "group": "书籍 · 货币崛起",
+    "title": "1. Dreams of Avarice / 货币与信用",
+    "text": "关注货币、借贷与银行怎样建立信任。区分贵金属数量与信用组织能力。",
+    "source": "https://en.wikipedia.org/wiki/The_Ascent_of_Money",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r23",
+    "group": "书籍 · 货币崛起",
+    "title": "2. Of Human Bondage / 债券",
+    "text": "关注国家借款与债券市场。观察财政承诺怎样影响出资者的信心。",
+    "source": "https://en.wikipedia.org/wiki/The_Ascent_of_Money",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r24",
+    "group": "书籍 · 货币崛起",
+    "title": "3. Blowing Bubbles / 股票与泡沫",
+    "text": "关注股份公司与股票市场。把风险共担的功能与投机扩张的条件放在一起考察。",
+    "source": "https://en.wikipedia.org/wiki/The_Ascent_of_Money",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r25",
+    "group": "书籍 · 货币崛起",
+    "title": "4. The Return of Risk / 风险与保险",
+    "text": "关注概率、保险和风险保障。思考私人保险与公共保障分别覆盖哪些风险。",
+    "source": "https://en.wikipedia.org/wiki/The_Ascent_of_Money",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r26",
+    "group": "书籍 · 货币崛起",
+    "title": "5. Safe as Houses / 房地产",
+    "text": "关注住房、抵押贷款与家庭财富。房屋是使用品、资产，也可能成为融资抵押物。",
+    "source": "https://en.wikipedia.org/wiki/The_Ascent_of_Money",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r27",
+    "group": "书籍 · 货币崛起",
+    "title": "6. From Empire to Chimerica / 全球金融",
+    "text": "关注国际资本联系。研究跨国储蓄、投资和融资怎样相互依赖。",
+    "source": "https://en.wikipedia.org/wiki/The_Ascent_of_Money",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r28",
+    "group": "书籍 · 中国货币史",
+    "title": "读前说明",
+    "text": "商务印书馆所列1958年蓝本；第九章为年表\n资料状态：已核对目录或公开介绍，未完成逐章正文核验。以下为简短主题导读／目录索引，不冒充原书逐章摘要。",
+    "source": "https://www.cp.com.cn/book/f6b4adfc-9.html",
+    "status": "目录已核对 · 正文待核验"
+  },
+  {
+    "id": "r29",
+    "group": "书籍 · 中国货币史",
+    "title": "1. 货币的发生",
+    "text": "阅读时分别记录货币形态、购买力、信用安排与制度背景；用当时材料检验判断，不将后世概念直接套用。",
+    "source": "https://www.cp.com.cn/book/f6b4adfc-9.html",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r30",
+    "group": "书籍 · 中国货币史",
+    "title": "2. 两汉的货币",
+    "text": "阅读时分别记录货币形态、购买力、信用安排与制度背景；用当时材料检验判断，不将后世概念直接套用。",
+    "source": "https://www.cp.com.cn/book/f6b4adfc-9.html",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r31",
+    "group": "书籍 · 中国货币史",
+    "title": "3. 晋到隋的货币",
+    "text": "阅读时分别记录货币形态、购买力、信用安排与制度背景；用当时材料检验判断，不将后世概念直接套用。",
+    "source": "https://www.cp.com.cn/book/f6b4adfc-9.html",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r32",
+    "group": "书籍 · 中国货币史",
+    "title": "4. 唐代的货币",
+    "text": "阅读时分别记录货币形态、购买力、信用安排与制度背景；用当时材料检验判断，不将后世概念直接套用。",
+    "source": "https://www.cp.com.cn/book/f6b4adfc-9.html",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r33",
+    "group": "书籍 · 中国货币史",
+    "title": "5. 两宋的货币",
+    "text": "阅读时分别记录货币形态、购买力、信用安排与制度背景；用当时材料检验判断，不将后世概念直接套用。",
+    "source": "https://www.cp.com.cn/book/f6b4adfc-9.html",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r34",
+    "group": "书籍 · 中国货币史",
+    "title": "6. 金元的货币",
+    "text": "阅读时分别记录货币形态、购买力、信用安排与制度背景；用当时材料检验判断，不将后世概念直接套用。",
+    "source": "https://www.cp.com.cn/book/f6b4adfc-9.html",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r35",
+    "group": "书籍 · 中国货币史",
+    "title": "7. 明代的货币",
+    "text": "阅读时分别记录货币形态、购买力、信用安排与制度背景；用当时材料检验判断，不将后世概念直接套用。",
+    "source": "https://www.cp.com.cn/book/f6b4adfc-9.html",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r36",
+    "group": "书籍 · 中国货币史",
+    "title": "8. 清代的货币",
+    "text": "阅读时分别记录货币形态、购买力、信用安排与制度背景；用当时材料检验判断，不将后世概念直接套用。",
+    "source": "https://www.cp.com.cn/book/f6b4adfc-9.html",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r37",
+    "group": "书籍 · 中国货币史",
+    "title": "9. 中国货币史大事年表",
+    "text": "阅读时分别记录货币形态、购买力、信用安排与制度背景；用当时材料检验判断，不将后世概念直接套用。",
+    "source": "https://www.cp.com.cn/book/f6b4adfc-9.html",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r38",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "读前说明",
+    "text": "英文第七版，2015；以下中文为章节主题提示\n资料状态：已核对目录或公开介绍，未完成逐章正文核验。以下为简短主题导读／目录索引，不冒充原书逐章摘要。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "目录已核对 · 正文待核验"
+  },
+  {
+    "id": "r39",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "1. 金融危机的反复出现",
+    "text": "阅读问题：本章涉及的参与者有哪些？信用、价格和政策通过什么渠道发生作用？把作者的机制解释与具体史料分开记录。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r40",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "2. 典型危机的结构",
+    "text": "阅读问题：本章涉及的参与者有哪些？信用、价格和政策通过什么渠道发生作用？把作者的机制解释与具体史料分开记录。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r41",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "3. 投机狂热",
+    "text": "阅读问题：本章涉及的参与者有哪些？信用、价格和政策通过什么渠道发生作用？把作者的机制解释与具体史料分开记录。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r42",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "4. 信用扩张",
+    "text": "阅读问题：本章涉及的参与者有哪些？信用、价格和政策通过什么渠道发生作用？把作者的机制解释与具体史料分开记录。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r43",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "5. 泡沫破裂前的关键阶段",
+    "text": "阅读问题：本章涉及的参与者有哪些？信用、价格和政策通过什么渠道发生作用？把作者的机制解释与具体史料分开记录。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r44",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "6. 狂热与账面财富",
+    "text": "阅读问题：本章涉及的参与者有哪些？信用、价格和政策通过什么渠道发生作用？把作者的机制解释与具体史料分开记录。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r45",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "7. 欺诈与信用周期",
+    "text": "阅读问题：本章涉及的参与者有哪些？信用、价格和政策通过什么渠道发生作用？把作者的机制解释与具体史料分开记录。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r46",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "8. 1618—1930年的国际传染",
+    "text": "阅读问题：本章涉及的参与者有哪些？信用、价格和政策通过什么渠道发生作用？把作者的机制解释与具体史料分开记录。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r47",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "9. 跨国泡沫传染",
+    "text": "阅读问题：本章涉及的参与者有哪些？信用、价格和政策通过什么渠道发生作用？把作者的机制解释与具体史料分开记录。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r48",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "10. 欧洲的狂热与崩溃",
+    "text": "阅读问题：本章涉及的参与者有哪些？信用、价格和政策通过什么渠道发生作用？把作者的机制解释与具体史料分开记录。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r49",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "11. 政策回应",
+    "text": "阅读问题：本章涉及的参与者有哪些？信用、价格和政策通过什么渠道发生作用？把作者的机制解释与具体史料分开记录。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r50",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "12. 国内最后贷款人",
+    "text": "阅读问题：本章涉及的参与者有哪些？信用、价格和政策通过什么渠道发生作用？把作者的机制解释与具体史料分开记录。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r51",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "13. 国际最后贷款人",
+    "text": "阅读问题：本章涉及的参与者有哪些？信用、价格和政策通过什么渠道发生作用？把作者的机制解释与具体史料分开记录。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r52",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "14. 雷曼恐慌",
+    "text": "阅读问题：本章涉及的参与者有哪些？信用、价格和政策通过什么渠道发生作用？把作者的机制解释与具体史料分开记录。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r53",
+    "group": "书籍 · 疯狂、惊恐和崩溃",
+    "title": "15. 历史的教训",
+    "text": "阅读问题：本章涉及的参与者有哪些？信用、价格和政策通过什么渠道发生作用？把作者的机制解释与具体史料分开记录。",
+    "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r54",
+    "group": "书籍 · Money Changes Everything",
+    "title": "读前说明",
+    "text": "2016英文版，29章；目录已核实，正文未取得\n资料状态：已核对目录或公开介绍，未完成逐章正文核验。以下为简短主题导读／目录索引，不冒充原书逐章摘要。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "目录已核对 · 正文待核验"
+  },
+  {
+    "id": "r55",
+    "group": "书籍 · Money Changes Everything",
+    "title": "1. Finance and Writing",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r56",
+    "group": "书籍 · Money Changes Everything",
+    "title": "2. Finance and Urbanism",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r57",
+    "group": "书籍 · Money Changes Everything",
+    "title": "3. Financial Architecture",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r58",
+    "group": "书籍 · Money Changes Everything",
+    "title": "4. Mesopotamian Twilight",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r59",
+    "group": "书籍 · Money Changes Everything",
+    "title": "5. Athenian Finance",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r60",
+    "group": "书籍 · Money Changes Everything",
+    "title": "6. Monetary Revolution",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r61",
+    "group": "书籍 · Money Changes Everything",
+    "title": "7. Roman Finance",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r62",
+    "group": "书籍 · Money Changes Everything",
+    "title": "8. China’s First Financial World",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r63",
+    "group": "书籍 · Money Changes Everything",
+    "title": "9. Unity and Bureaucracy",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r64",
+    "group": "书籍 · Money Changes Everything",
+    "title": "10. Financial Divergence",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r65",
+    "group": "书籍 · Money Changes Everything",
+    "title": "11. The Temple and Finance",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r66",
+    "group": "书籍 · Money Changes Everything",
+    "title": "12. Venice",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r67",
+    "group": "书籍 · Money Changes Everything",
+    "title": "13. Fibonacci and Finance",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r68",
+    "group": "书籍 · Money Changes Everything",
+    "title": "14. Immortal Bonds",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r69",
+    "group": "书籍 · Money Changes Everything",
+    "title": "15. The Discovery of Chance",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r70",
+    "group": "书籍 · Money Changes Everything",
+    "title": "16. Efficient Markets",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r71",
+    "group": "书籍 · Money Changes Everything",
+    "title": "17. Europa, Inc.",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r72",
+    "group": "书籍 · Money Changes Everything",
+    "title": "18. Corporations and Exploration",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r73",
+    "group": "书籍 · Money Changes Everything",
+    "title": "19. A Projecting Age",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r74",
+    "group": "书籍 · Money Changes Everything",
+    "title": "20. A Bubble in France",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r75",
+    "group": "书籍 · Money Changes Everything",
+    "title": "21. According to Hoyle",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r76",
+    "group": "书籍 · Money Changes Everything",
+    "title": "22. Securitization and Debt",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r77",
+    "group": "书籍 · Money Changes Everything",
+    "title": "23. Marx and Markets",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r78",
+    "group": "书籍 · Money Changes Everything",
+    "title": "24. China’s Financiers",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r79",
+    "group": "书籍 · Money Changes Everything",
+    "title": "25. The Russian Bear",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r80",
+    "group": "书籍 · Money Changes Everything",
+    "title": "26. Keynes to the Rescue",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r81",
+    "group": "书籍 · Money Changes Everything",
+    "title": "27. The New Financial World",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r82",
+    "group": "书籍 · Money Changes Everything",
+    "title": "28. Re-engineering the Future",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r83",
+    "group": "书籍 · Money Changes Everything",
+    "title": "29. Post-war Theory",
+    "text": "本章正文尚待核验。阅读时关注金融工具解决的具体问题、支持它的法律与社会条件，以及作者使用的材料。此处仅为目录索引，不是章节内容总结。",
+    "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+    "status": "章节导读 · 非正文总结"
+  },
+  {
+    "id": "r84",
+    "group": "书籍 · 这次不一样",
+    "title": "读前说明与材料状态",
+    "text": "重点方向：主权违约、银行危机、通胀与长期比较。应特别注意危机定义、样本选择和不同国家的数据可比性。\n尚未取得足够的正文材料与完整版本目录，逐章总结未完成。需要匹配版本的合法正文或足够的公开章节资料，才能补齐。",
+    "source": "https://press.princeton.edu/books/paperback/9780691152646/this-time-is-different",
+    "status": "待补全文与目录"
+  },
+  {
+    "id": "r85",
+    "group": "书籍 · 时间的价格",
+    "title": "读前说明与材料状态",
+    "text": "重点方向：利率的历史与资本配置。阅读时把作者对低利率的评价与具体证据分开，比较其他关于储蓄、投资及政策约束的解释。\n尚未取得足够的正文材料与完整版本目录，逐章总结未完成。需要匹配版本的合法正文或足够的公开章节资料，才能补齐。",
+    "source": "https://www.everand.com/book/586724266/The-Price-of-Time-The-Real-Story-of-Interest",
+    "status": "待补全文与目录"
+  },
+  {
+    "id": "r86",
+    "group": "书籍 · 美国货币史（1867—1960）",
+    "title": "读前说明与材料状态",
+    "text": "重点方向：货币存量、银行行为与美国经济变化。阅读时注意货币统计口径，以及由历史相关关系建立因果论证的方法。\n尚未取得足够的正文材料与完整版本目录，逐章总结未完成。需要匹配版本的合法正文或足够的公开章节资料，才能补齐。",
+    "source": "https://www.jstor.org/stable/j.ctt7s1vp",
+    "status": "待补全文与目录"
+  },
+  {
+    "id": "r87",
+    "group": "书籍 · 债务危机",
+    "title": "读前说明与材料状态",
+    "text": "全书按债务危机模板、详细案例与更广泛案例材料组织。阅读时把投资者的分析框架当作待检验解释，关注本外币债务、政策权限与收入变化。\n尚未取得足够的正文材料与完整版本目录，逐章总结未完成。需要匹配版本的合法正文或足够的公开章节资料，才能补齐。",
+    "source": "https://www.simonandschuster.net/books/Principles-for-Navigating-Big-Debt-Crises/Ray-Dalio/Principles/9781668009291",
+    "status": "待补全文与目录"
+  }
+]

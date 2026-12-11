@@ -1,0 +1,666 @@
+{
+  "version": 2,
+  "updated": "2026-12-11",
+  "articles": [
+    {
+      "id": "r1",
+      "group": "知识地图",
+      "title": "货币与信用",
+      "text": "货币兼具计价、支付和价值储藏功能；信用则是跨时间履约的安排。两者有关，但不是同一概念。银行存款既是客户的资产，也是银行的负债。\n例子：商人赊购原料，今天得到货物，未来付款；这个承诺只有在卖方愿意接受、契约可执行时才有价值。\n研究时分别检查：用什么计价、用什么结算、谁发行、能否兑换、违约怎样处理。不要把所有地区都放入同一条“金属货币到纸币”的演进路线。",
+      "source": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-in-the-modern-economy-an-introduction",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r2",
+      "group": "知识地图",
+      "title": "利息与债券",
+      "text": "利息是跨时间使用资金的价格之一，受到期限、信用风险、流动性和通胀预期影响。名义利率扣除通胀后的实际购买力变化，才更接近储蓄者关心的结果。\n固定现金流债券在市场折现率上升时，现值通常下降。期限越长、现金流越靠后，对利率变化通常越敏感。\n研究历史债券要区分票面利率、市场收益率与持有期总回报。违约、税收、再投资和币种都可能改变结果。",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r3",
+      "group": "知识地图",
+      "title": "银行与资产负债表",
+      "text": "银行用存款和其他融资支持贷款、证券等资产。资本是吸收损失的缓冲。账面资产大于负债，并不意味着现金足以应对集中提款。\n流动性问题是当前支付困难；偿付能力问题是资产价值不足以覆盖负债。两者会相互转化：被迫低价卖出资产，可能使暂时缺现金的银行遭受真实亏损。\n阅读银行危机时，画出存款人、银行、借款人和央行之间的资产负债关系。",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r4",
+      "group": "知识地图",
+      "title": "股票、股份公司与保险",
+      "text": "债权通常约定偿付顺序和条件；股权承担剩余风险，也分享剩余收益。股份公司使多个出资者能够共同承担项目风险，但同时产生经营者与投资者的信息和激励问题。\n保险通过合同分担特定风险；风险是否可以分散，取决于事件之间的相关性。大量风险同时发生时，简单汇集并不能消除损失。\n研究金融发展时，也要看它如何支持贸易、基础设施与家庭保障。",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r5",
+      "group": "知识地图",
+      "title": "财政、国债与国家信用",
+      "text": "政府借债把未来收入与当前支出联系起来。税收能力、预算安排、政治承诺和债权人权利，会影响政府融资条件。\n本币债与外币债不同；短期债与长期债不同；债务由国内持有还是境外持有，也影响危机传播和调整成本。\n债务占GDP比重只是起点，还需看利息支出、到期分布、经济增长、税基与融资条件。",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r6",
+      "group": "知识地图",
+      "title": "汇率与国际货币体系",
+      "text": "固定汇率意味着维持某种兑换承诺；浮动汇率允许价格调整，但不能自动消除外币债务风险。金本位、布雷顿森林体系与现代浮动汇率要放回各自的制度环境。\n如果企业收入来自本币、债务却以外币计价，本币贬值可能提高偿债负担。资本突然流出又可能迫使资产出售和信用收缩。\n比较历史时，应说明资本管制、储备、国际贷款渠道与政策权限。",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r7",
+      "group": "知识地图",
+      "title": "泡沫、杠杆与金融传染",
+      "text": "资产上涨可能提高抵押品价值，使更多借款成为可能；新增购买又可能推高价格。反向过程则可能形成追加保证金、被迫出售和进一步下跌。\n但上涨本身不足以证明泡沫。需要研究现金流预期、融资结构、交易约束与参与者信息。\n危机传播可以经过共同债权人、银行间融资、贸易联系或预期变化。不能把不同危机都归结为同一个原因。",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r8",
+      "group": "知识地图",
+      "title": "通胀、通缩与财富分配",
+      "text": "通胀改变货币购买力，也可能改变固定名义债务的实际负担。通缩则可能使既定债务相对于收入更沉重。\n影响并不平均：工资调整速度、资产种类、债务期限和合同指数化程度都会影响谁受益、谁受损。\n研究资产表现时，应同时记录名义与实际收益、币种、分红利息及观察窗口。历史相似不能直接转化为投资指令。",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r9",
+      "group": "历史时间线",
+      "title": "早期金融",
+      "text": "债务记录、计量、利息与履约。关注契约如何使跨时间交换成为可能。",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r10",
+      "group": "历史时间线",
+      "title": "中国货币传统",
+      "text": "把铸币、纸币、白银、税收和商业信用放在相应时代观察。不同货币与支付形式可以并存。",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r11",
+      "group": "历史时间线",
+      "title": "商业与国家融资",
+      "text": "股份公司、国债和银行构成新的资金组织方式。关注法律、财政和投资者权利。",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r12",
+      "group": "历史时间线",
+      "title": "工业化与国际资本",
+      "text": "铁路等长期项目需要大量资金；研究证券发行、投资者信息以及国际融资。",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r13",
+      "group": "历史时间线",
+      "title": "战争与大萧条",
+      "text": "区分战争财政、物价变化、股市崩盘、银行恐慌和政策选择，不把它们压缩成一个事件。",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r14",
+      "group": "历史时间线",
+      "title": "战后货币秩序",
+      "text": "1944年布雷顿森林会议提出战后制度安排；1971年美国停止美元对黄金的官方兑换，随后汇率安排继续演变。",
+      "source": "https://www.federalreservehistory.org/essays/bretton-woods-created",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r15",
+      "group": "历史时间线",
+      "title": "金融全球化",
+      "text": "研究跨境银行、外币债务、证券化与金融监管；联系日本泡沫、亚洲危机和2008年危机。",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r16",
+      "group": "案例研究",
+      "title": "1694：英格兰银行与战争融资",
+      "text": "英格兰银行最初以私人银行形式为政府服务，成立的重要目的与对法国战争融资有关。\n机制：出资者提供资金，银行与政府建立债权债务和特许安排。研究重点是承诺怎样变得可信，而非把它等同于今天的中央银行。\n比较问题：私人信用与国家信用如何结合？财政能力和法律安排分别发挥什么作用？",
+      "source": "https://www.bankofengland.co.uk/about/history",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r17",
+      "group": "案例研究",
+      "title": "1930—1931：美国银行恐慌",
+      "text": "把1929年股灾与之后的银行恐慌分开考察。银行之间的往来关系可以传播局部机构的困难，储户提款又可能进一步压缩流动性。\n研究框架：银行资产质量、存款转现金、跨地区传染、央行回应。比较货币收缩解释与信贷中介受损解释，寻找地区差异及时间顺序。\n不能仅凭事后股价低点判断当时政策是否明显错误。",
+      "source": "https://www.federalreservehistory.org/essays/banking-panics-1930-31",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r18",
+      "group": "案例研究",
+      "title": "1970年代：通胀与政策约束",
+      "text": "这是研究供给冲击、工资价格形成、货币制度和政策回应的专题入口，不能简单归类为一次银行危机。\n先分开能源价格、一般物价、名义利率与实际利率，再研究它们怎样相互作用。比较国家之间的政策选择，避免由单一国家经历推导普遍规律。\n数据练习：用同一币种比较现金、长期债券和股票的含收益回报，明确起止年份。",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r19",
+      "group": "案例研究",
+      "title": "2008：房地产、证券化与短期融资",
+      "text": "把借款人、放贷机构、证券化载体、投资者和短期资金提供者画在同一张关系图上。关注资产现金流与融资期限是否匹配。\n机制问题：抵押品价值下降后，损失通过哪些合同传递？融资不续作会怎样迫使资产出售？担保与流动性支持分别处理什么问题？\n比较1930年代时，要说明存款保险、央行工具、监管范围和跨境融资的制度差异。",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "r20",
+      "group": "研究方法",
+      "title": "从故事到证据",
+      "text": "一份研究笔记包含：明确问题、事实时间线、参与者关系、机制解释、竞争解释和结论边界。\n原始材料包括契约、账簿、年报、法规和当时报刊。央行网站的历史文章通常是二手叙述，也需要辨认作者与依据。\n数据必须记录来源、单位、时间频率、缺失值、修订情况。跨时代比较要处理币种、通胀、边界变化与统计口径。\n不要只选择支持自己判断的案例；也要问：相似条件下，为什么有些地方没有发生危机？",
+      "source": "",
+      "status": "原创学习笔记",
+      "kind": "knowledge",
+      "related": []
+    },
+    {
+      "id": "goetzmann-intro",
+      "bookId": "book-2",
+      "group": "书籍总结",
+      "title": "Money Changes Everything · 导论总结",
+      "kind": "summary",
+      "status": "已读正文 · 导论简要总结（不是全书总结）",
+      "text": "作者把金融理解为安排时间、风险与资本的技术：借贷使未来收入支持当前需要，投资把当前资源留给未来，保险则重新分配不确定性。契约和法律使这种合作能够超出亲属关系，进入陌生人组成的城市与市场。\n导论同时强调金融的两面性：它支持生产、知识传播和社会流动，也可能造成剥削、失衡与危机。中国和欧洲的不同路径提示，金融制度受社会环境塑造。全书把机构与契约，以及计算、记录和概率分析，作为相互联系的研究对象。",
+      "editorial": "编者辨析：这里呈现的是作者的研究立场，不等于已经证明每一次金融创新都改善社会福利。后续章节需要逐项检验其史料和因果解释。",
+      "question": "同一种融资工具，为什么可能同时扩大机会与造成新的风险？",
+      "source": "https://assets.press.princeton.edu/chapters/i11147.pdf",
+      "locator": "出版社导论节选，印刷页1—14；PDF页1—14",
+      "related": [
+        "r1",
+        "r4",
+        "r20"
+      ]
+    },
+    {
+      "id": "dalio-intro",
+      "bookId": "book-8",
+      "group": "书籍总结",
+      "title": "债务危机 · 导言总结",
+      "kind": "summary",
+      "status": "已读正文 · 导言简要总结（不是全书总结）",
+      "text": "达利欧从宏观投资者的实践出发，解释为何要研究自己未亲历的危机。他按当时可得的信息重建历史过程，再比较多次事件，提炼共同机制并检查个别差异。\n全书采用三种观察尺度：概括债务周期的框架、三个详细历史案例，以及48个案例的图表汇编。作者希望读者在概括与细节之间往返，既辨认反复出现的过程，也解释各次危机为何不同；他将此定位为供讨论的一种视角。",
+      "editorial": "编者辨析：历史分类和平均曲线本身不构成因果证明。阅读后续正文时，需要检查案例如何入选、哪些事件被排除，以及框架在哪些条件下不适用。",
+      "question": "用危机发生后的完整信息重建历史，可能怎样夸大当时的可预测性？",
+      "source": "https://www.bridgewater.com/big-debt-crises/principles-for-navigating-big-debt-crises-by-ray-dalio.pdf",
+      "locator": "第一部分导言，印刷页7—8；合并PDF页7—8",
+      "related": [
+        "r3",
+        "r7",
+        "r20"
+      ]
+    }
+  ],
+  "books": [
+    {
+      "id": "book-1",
+      "title": "货币崛起",
+      "author": "尼尔·弗格森",
+      "chapters": [
+        {
+          "title": "1. Dreams of Avarice / 货币与信用",
+          "status": "pending"
+        },
+        {
+          "title": "2. Of Human Bondage / 债券",
+          "status": "pending"
+        },
+        {
+          "title": "3. Blowing Bubbles / 股票与泡沫",
+          "status": "pending"
+        },
+        {
+          "title": "4. The Return of Risk / 风险与保险",
+          "status": "pending"
+        },
+        {
+          "title": "5. Safe as Houses / 房地产",
+          "status": "pending"
+        },
+        {
+          "title": "6. From Empire to Chimerica / 全球金融",
+          "status": "pending"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/The_Ascent_of_Money",
+      "version": "六章英文初版结构；中文标题为阅读提示",
+      "material": "需提供完整正文、版权页和目录",
+      "scope": "全部正文尚待总结",
+      "summaryIds": []
+    },
+    {
+      "id": "book-2",
+      "title": "Money Changes Everything",
+      "author": "William N. Goetzmann",
+      "chapters": [
+        {
+          "title": "1. Finance and Writing",
+          "status": "pending"
+        },
+        {
+          "title": "2. Finance and Urbanism",
+          "status": "pending"
+        },
+        {
+          "title": "3. Financial Architecture",
+          "status": "pending"
+        },
+        {
+          "title": "4. Mesopotamian Twilight",
+          "status": "pending"
+        },
+        {
+          "title": "5. Athenian Finance",
+          "status": "pending"
+        },
+        {
+          "title": "6. Monetary Revolution",
+          "status": "pending"
+        },
+        {
+          "title": "7. Roman Finance",
+          "status": "pending"
+        },
+        {
+          "title": "8. China’s First Financial World",
+          "status": "pending"
+        },
+        {
+          "title": "9. Unity and Bureaucracy",
+          "status": "pending"
+        },
+        {
+          "title": "10. Financial Divergence",
+          "status": "pending"
+        },
+        {
+          "title": "11. The Temple and Finance",
+          "status": "pending"
+        },
+        {
+          "title": "12. Venice",
+          "status": "pending"
+        },
+        {
+          "title": "13. Fibonacci and Finance",
+          "status": "pending"
+        },
+        {
+          "title": "14. Immortal Bonds",
+          "status": "pending"
+        },
+        {
+          "title": "15. The Discovery of Chance",
+          "status": "pending"
+        },
+        {
+          "title": "16. Efficient Markets",
+          "status": "pending"
+        },
+        {
+          "title": "17. Europa, Inc.",
+          "status": "pending"
+        },
+        {
+          "title": "18. Corporations and Exploration",
+          "status": "pending"
+        },
+        {
+          "title": "19. A Projecting Age",
+          "status": "pending"
+        },
+        {
+          "title": "20. A Bubble in France",
+          "status": "pending"
+        },
+        {
+          "title": "21. According to Hoyle",
+          "status": "pending"
+        },
+        {
+          "title": "22. Securitization and Debt",
+          "status": "pending"
+        },
+        {
+          "title": "23. Marx and Markets",
+          "status": "pending"
+        },
+        {
+          "title": "24. China’s Financiers",
+          "status": "pending"
+        },
+        {
+          "title": "25. The Russian Bear",
+          "status": "pending"
+        },
+        {
+          "title": "26. Keynes to the Rescue",
+          "status": "pending"
+        },
+        {
+          "title": "27. The New Financial World",
+          "status": "pending"
+        },
+        {
+          "title": "28. Re-engineering the Future",
+          "status": "pending"
+        },
+        {
+          "title": "29. Post-war Theory",
+          "status": "pending"
+        }
+      ],
+      "source": "https://www.si.edu/object/money-changes-everything-how-finance-made-civilization-possible-william-n-goetzmann%3Asiris_sil_1064085",
+      "version": "2016英文版，29章；目录已核实，正文未取得",
+      "material": "已取得出版社导论节选（14页）；仍缺第1—29章及结论正文",
+      "scope": "导论已有简要总结；其余章节缺正文",
+      "summaryIds": [
+        "goetzmann-intro"
+      ]
+    },
+    {
+      "id": "book-3",
+      "title": "中国货币史",
+      "author": "彭信威",
+      "chapters": [
+        {
+          "title": "1. 货币的发生",
+          "status": "pending"
+        },
+        {
+          "title": "2. 两汉的货币",
+          "status": "pending"
+        },
+        {
+          "title": "3. 晋到隋的货币",
+          "status": "pending"
+        },
+        {
+          "title": "4. 唐代的货币",
+          "status": "pending"
+        },
+        {
+          "title": "5. 两宋的货币",
+          "status": "pending"
+        },
+        {
+          "title": "6. 金元的货币",
+          "status": "pending"
+        },
+        {
+          "title": "7. 明代的货币",
+          "status": "pending"
+        },
+        {
+          "title": "8. 清代的货币",
+          "status": "pending"
+        },
+        {
+          "title": "9. 中国货币史大事年表",
+          "status": "pending"
+        }
+      ],
+      "source": "https://www.cp.com.cn/book/f6b4adfc-9.html",
+      "version": "商务印书馆所列1958年蓝本；第九章为年表",
+      "material": "需提供完整正文、版权页和目录",
+      "scope": "全部正文尚待总结",
+      "summaryIds": []
+    },
+    {
+      "id": "book-4",
+      "title": "疯狂、惊恐和崩溃",
+      "author": "金德尔伯格、阿利伯",
+      "chapters": [
+        {
+          "title": "1. 金融危机的反复出现",
+          "status": "pending"
+        },
+        {
+          "title": "2. 典型危机的结构",
+          "status": "pending"
+        },
+        {
+          "title": "3. 投机狂热",
+          "status": "pending"
+        },
+        {
+          "title": "4. 信用扩张",
+          "status": "pending"
+        },
+        {
+          "title": "5. 泡沫破裂前的关键阶段",
+          "status": "pending"
+        },
+        {
+          "title": "6. 狂热与账面财富",
+          "status": "pending"
+        },
+        {
+          "title": "7. 欺诈与信用周期",
+          "status": "pending"
+        },
+        {
+          "title": "8. 1618—1930年的国际传染",
+          "status": "pending"
+        },
+        {
+          "title": "9. 跨国泡沫传染",
+          "status": "pending"
+        },
+        {
+          "title": "10. 欧洲的狂热与崩溃",
+          "status": "pending"
+        },
+        {
+          "title": "11. 政策回应",
+          "status": "pending"
+        },
+        {
+          "title": "12. 国内最后贷款人",
+          "status": "pending"
+        },
+        {
+          "title": "13. 国际最后贷款人",
+          "status": "pending"
+        },
+        {
+          "title": "14. 雷曼恐慌",
+          "status": "pending"
+        },
+        {
+          "title": "15. 历史的教训",
+          "status": "pending"
+        }
+      ],
+      "source": "https://www.gbv.de/dms/zbw/826138640.pdf",
+      "version": "英文第七版，2015；以下中文为章节主题提示",
+      "material": "需提供完整正文、版权页和目录",
+      "scope": "全部正文尚待总结",
+      "summaryIds": []
+    },
+    {
+      "id": "book-5",
+      "title": "这次不一样",
+      "author": "卡门·莱因哈特、肯尼斯·罗格夫",
+      "chapters": [],
+      "source": "https://press.princeton.edu/books/paperback/9780691152646/this-time-is-different",
+      "version": "待版权页确认版本",
+      "material": "需提供完整正文、版权页和目录",
+      "scope": "全部正文尚待总结",
+      "summaryIds": []
+    },
+    {
+      "id": "book-6",
+      "title": "时间的价格",
+      "author": "爱德华·钱塞勒",
+      "chapters": [],
+      "source": "https://www.everand.com/book/586724266/The-Price-of-Time-The-Real-Story-of-Interest",
+      "version": "待版权页确认版本",
+      "material": "需提供完整正文、版权页和目录",
+      "scope": "全部正文尚待总结",
+      "summaryIds": []
+    },
+    {
+      "id": "book-7",
+      "title": "美国货币史（1867—1960）",
+      "author": "米尔顿·弗里德曼、安娜·施瓦茨",
+      "chapters": [],
+      "source": "https://www.jstor.org/stable/j.ctt7s1vp",
+      "version": "待版权页确认版本",
+      "material": "需提供完整正文、版权页和目录",
+      "scope": "全部正文尚待总结",
+      "summaryIds": []
+    },
+    {
+      "id": "book-8",
+      "title": "债务危机",
+      "author": "瑞·达利欧",
+      "chapters": [],
+      "source": "https://www.simonandschuster.net/books/Principles-for-Navigating-Big-Debt-Crises/Ray-Dalio/Principles/9781668009291",
+      "version": "桥水公开2018年英文研究版，三部分独立编页",
+      "material": "已取得桥水公开英文完整PDF（480页），无需重复提供；若希望按中文译本章节整理，可提供该译本",
+      "scope": "导言已有简要总结；正文分节和案例尚待逐项阅读与总结",
+      "summaryIds": [
+        "dalio-intro"
+      ]
+    }
+  ],
+  "legacyTitles": {
+    "r0": "开始阅读 / 金融史私人阅读馆",
+    "r1": "知识地图 / 货币与信用",
+    "r2": "知识地图 / 利息与债券",
+    "r3": "知识地图 / 银行与资产负债表",
+    "r4": "知识地图 / 股票、股份公司与保险",
+    "r5": "知识地图 / 财政、国债与国家信用",
+    "r6": "知识地图 / 汇率与国际货币体系",
+    "r7": "知识地图 / 泡沫、杠杆与金融传染",
+    "r8": "知识地图 / 通胀、通缩与财富分配",
+    "r9": "历史时间线 / 早期金融",
+    "r10": "历史时间线 / 中国货币传统",
+    "r11": "历史时间线 / 商业与国家融资",
+    "r12": "历史时间线 / 工业化与国际资本",
+    "r13": "历史时间线 / 战争与大萧条",
+    "r14": "历史时间线 / 战后货币秩序",
+    "r15": "历史时间线 / 金融全球化",
+    "r16": "案例研究 / 1694：英格兰银行与战争融资",
+    "r17": "案例研究 / 1930—1931：美国银行恐慌",
+    "r18": "案例研究 / 1970年代：通胀与政策约束",
+    "r19": "案例研究 / 2008：房地产、证券化与短期融资",
+    "r20": "研究方法 / 从故事到证据",
+    "r21": "书籍 · 货币崛起 / 读前说明",
+    "r22": "书籍 · 货币崛起 / 1. Dreams of Avarice / 货币与信用",
+    "r23": "书籍 · 货币崛起 / 2. Of Human Bondage / 债券",
+    "r24": "书籍 · 货币崛起 / 3. Blowing Bubbles / 股票与泡沫",
+    "r25": "书籍 · 货币崛起 / 4. The Return of Risk / 风险与保险",
+    "r26": "书籍 · 货币崛起 / 5. Safe as Houses / 房地产",
+    "r27": "书籍 · 货币崛起 / 6. From Empire to Chimerica / 全球金融",
+    "r28": "书籍 · 中国货币史 / 读前说明",
+    "r29": "书籍 · 中国货币史 / 1. 货币的发生",
+    "r30": "书籍 · 中国货币史 / 2. 两汉的货币",
+    "r31": "书籍 · 中国货币史 / 3. 晋到隋的货币",
+    "r32": "书籍 · 中国货币史 / 4. 唐代的货币",
+    "r33": "书籍 · 中国货币史 / 5. 两宋的货币",
+    "r34": "书籍 · 中国货币史 / 6. 金元的货币",
+    "r35": "书籍 · 中国货币史 / 7. 明代的货币",
+    "r36": "书籍 · 中国货币史 / 8. 清代的货币",
+    "r37": "书籍 · 中国货币史 / 9. 中国货币史大事年表",
+    "r38": "书籍 · 疯狂、惊恐和崩溃 / 读前说明",
+    "r39": "书籍 · 疯狂、惊恐和崩溃 / 1. 金融危机的反复出现",
+    "r40": "书籍 · 疯狂、惊恐和崩溃 / 2. 典型危机的结构",
+    "r41": "书籍 · 疯狂、惊恐和崩溃 / 3. 投机狂热",
+    "r42": "书籍 · 疯狂、惊恐和崩溃 / 4. 信用扩张",
+    "r43": "书籍 · 疯狂、惊恐和崩溃 / 5. 泡沫破裂前的关键阶段",
+    "r44": "书籍 · 疯狂、惊恐和崩溃 / 6. 狂热与账面财富",
+    "r45": "书籍 · 疯狂、惊恐和崩溃 / 7. 欺诈与信用周期",
+    "r46": "书籍 · 疯狂、惊恐和崩溃 / 8. 1618—1930年的国际传染",
+    "r47": "书籍 · 疯狂、惊恐和崩溃 / 9. 跨国泡沫传染",
+    "r48": "书籍 · 疯狂、惊恐和崩溃 / 10. 欧洲的狂热与崩溃",
+    "r49": "书籍 · 疯狂、惊恐和崩溃 / 11. 政策回应",
+    "r50": "书籍 · 疯狂、惊恐和崩溃 / 12. 国内最后贷款人",
+    "r51": "书籍 · 疯狂、惊恐和崩溃 / 13. 国际最后贷款人",
+    "r52": "书籍 · 疯狂、惊恐和崩溃 / 14. 雷曼恐慌",
+    "r53": "书籍 · 疯狂、惊恐和崩溃 / 15. 历史的教训",
+    "r54": "书籍 · Money Changes Everything / 读前说明",
+    "r55": "书籍 · Money Changes Everything / 1. Finance and Writing",
+    "r56": "书籍 · Money Changes Everything / 2. Finance and Urbanism",
+    "r57": "书籍 · Money Changes Everything / 3. Financial Architecture",
+    "r58": "书籍 · Money Changes Everything / 4. Mesopotamian Twilight",
+    "r59": "书籍 · Money Changes Everything / 5. Athenian Finance",
+    "r60": "书籍 · Money Changes Everything / 6. Monetary Revolution",
+    "r61": "书籍 · Money Changes Everything / 7. Roman Finance",
+    "r62": "书籍 · Money Changes Everything / 8. China’s First Financial World",
+    "r63": "书籍 · Money Changes Everything / 9. Unity and Bureaucracy",
+    "r64": "书籍 · Money Changes Everything / 10. Financial Divergence",
+    "r65": "书籍 · Money Changes Everything / 11. The Temple and Finance",
+    "r66": "书籍 · Money Changes Everything / 12. Venice",
+    "r67": "书籍 · Money Changes Everything / 13. Fibonacci and Finance",
+    "r68": "书籍 · Money Changes Everything / 14. Immortal Bonds",
+    "r69": "书籍 · Money Changes Everything / 15. The Discovery of Chance",
+    "r70": "书籍 · Money Changes Everything / 16. Efficient Markets",
+    "r71": "书籍 · Money Changes Everything / 17. Europa, Inc.",
+    "r72": "书籍 · Money Changes Everything / 18. Corporations and Exploration",
+    "r73": "书籍 · Money Changes Everything / 19. A Projecting Age",
+    "r74": "书籍 · Money Changes Everything / 20. A Bubble in France",
+    "r75": "书籍 · Money Changes Everything / 21. According to Hoyle",
+    "r76": "书籍 · Money Changes Everything / 22. Securitization and Debt",
+    "r77": "书籍 · Money Changes Everything / 23. Marx and Markets",
+    "r78": "书籍 · Money Changes Everything / 24. China’s Financiers",
+    "r79": "书籍 · Money Changes Everything / 25. The Russian Bear",
+    "r80": "书籍 · Money Changes Everything / 26. Keynes to the Rescue",
+    "r81": "书籍 · Money Changes Everything / 27. The New Financial World",
+    "r82": "书籍 · Money Changes Everything / 28. Re-engineering the Future",
+    "r83": "书籍 · Money Changes Everything / 29. Post-war Theory",
+    "r84": "书籍 · 这次不一样 / 读前说明与材料状态",
+    "r85": "书籍 · 时间的价格 / 读前说明与材料状态",
+    "r86": "书籍 · 美国货币史（1867—1960） / 读前说明与材料状态",
+    "r87": "书籍 · 债务危机 / 读前说明与材料状态"
+  }
+}
